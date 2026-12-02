@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; }
+  body {
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: #F8F0E3;
+    background:
+      radial-gradient(1000px 700px at 12% 0%, rgba(233,185,73,.18), transparent 65%),
+      radial-gradient(900px 700px at 88% 100%, rgba(139,92,246,.28), transparent 65%),
+      linear-gradient(135deg, #0B1026 0%, #0A0A16 55%, #05070F 100%);
+    position: relative;
+  }
+  .head { text-align: center; padding: 54px 0 0; }
+  .kicker { color: #E9B949; font-size: 14px; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; }
+  h1 { font-size: 46px; line-height: 1.1; letter-spacing: -1.2px; margin: 14px 0 8px; }
+  h1 span { color: #E9B949; }
+  .sub { color: #B8A7AF; font-size: 17px; margin: 0; }
+  .grid { display: flex; justify-content: center; gap: 34px; margin-top: 46px; }
+  .item { width: 300px; text-align: center; }
+  .phone {
+    width: 300px; height: 650px; border: 10px solid #0B0B10; border-radius: 44px;
+    background: #000; overflow: hidden; position: relative;
+    box-shadow: 0 30px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.06);
+  }
+  .phone::before {
+    content: ""; position: absolute; z-index: 3; top: 13px; left: 50%;
+    transform: translateX(-50%); width: 86px; height: 20px;
+    background: #0B0B10; border-radius: 20px;
+  }
+  .phone img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .label { margin-top: 16px; font-size: 18px; font-weight: 800; }
+  .desc { margin-top: 4px; font-size: 13px; color: #9C91A3; }
+  .footer { text-align: center; position: absolute; bottom: 34px; width: 100%; color: #7F7487; font-size: 13px; letter-spacing: .08em; }
+</style>
+</head>
+<body>
+  <div class="head">
+    <div class="kicker">Un juego, cuatro mesas</div>
+    <h1>Elige el tema que más te apetezca <span>esta noche.</span></h1>
+    <p class="sub">Cambia de aspecto desde el engranaje del menú principal. Se guarda en tu dispositivo.</p>
+  </div>
+  <div class="grid">
+    <div class="item">
+      <div class="phone"><img src="../screenshots/home-dark.png" alt="Noche de póker"></div>
+      <div class="label">Noche de póker</div>
+      <div class="desc">Burdeos y oro</div>
+    </div>
+    <div class="item">
+      <div class="phone"><img src="../screenshots/home-light.png" alt="Sala clara"></div>
+      <div class="label">Sala clara</div>
+      <div class="desc">Crema, tinta y rojo</div>
+    </div>
+    <div class="item">
+      <div class="phone"><img src="../screenshots/home-green.png" alt="Mesa verde"></div>
+      <div class="label">Mesa verde</div>
+      <div class="desc">Verde profundo y oro</div>
+    </div>
+    <div class="item">
+      <div class="phone"><img src="../screenshots/home-aurora.png" alt="Aurora"></div>
+      <div class="label">Aurora</div>
+      <div class="desc">Azul noche, violeta y cian</div>
+    </div>
+  </div>
+  <div class="footer">DADOS · CUATRO TEMAS · TOP 15 · PIKKRR</div>
+</body>
+</html>

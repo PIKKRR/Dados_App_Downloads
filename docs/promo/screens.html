@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; }
+  body {
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: #F8F0E3;
+    background:
+      radial-gradient(1000px 700px at 10% 10%, rgba(139,92,246,.30), transparent 65%),
+      radial-gradient(900px 700px at 92% 90%, rgba(34,211,238,.20), transparent 65%),
+      linear-gradient(135deg, #0B1026 0%, #0A0A16 55%, #05070F 100%);
+    position: relative;
+  }
+  .head { text-align: center; padding: 46px 0 0; }
+  .kicker { color: #E9B949; font-size: 14px; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; }
+  h1 { font-size: 44px; line-height: 1.1; letter-spacing: -1.2px; margin: 14px 0 8px; }
+  h1 span { color: #E9B949; }
+  .sub { color: #B8A7AF; font-size: 17px; margin: 0; }
+  .grid { display: flex; justify-content: center; gap: 36px; margin-top: 38px; }
+  .item { width: 300px; text-align: center; }
+  .phone {
+    width: 300px; height: 650px; border: 10px solid #0B0B10; border-radius: 44px;
+    background: #000; overflow: hidden; position: relative;
+    box-shadow: 0 30px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.06);
+  }
+  .phone::before {
+    content: ""; position: absolute; z-index: 3; top: 13px; left: 50%;
+    transform: translateX(-50%); width: 86px; height: 20px;
+    background: #0B0B10; border-radius: 20px;
+  }
+  .phone img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .label { margin-top: 14px; font-size: 18px; font-weight: 800; }
+  .desc { margin-top: 4px; font-size: 13px; color: #9C91A3; }
+  .footer { text-align: center; position: absolute; bottom: 30px; width: 100%; color: #7F7487; font-size: 13px; letter-spacing: .08em; }
+</style>
+</head>
+<body>
+  <div class="head">
+    <div class="kicker">De la tirada al podio</div>
+    <h1>Todo lo que necesitas para <span>la partida perfecta.</span></h1>
+    <p class="sub">Anota los dados, compite por el Top 15 y celebra los récords personales.</p>
+  </div>
+  <div class="grid">
+    <div class="item">
+      <div class="phone"><img src="../screenshots/setup.png" alt="Configuración"></div>
+      <div class="label">Prepara la mesa</div>
+      <div class="desc">Jugadores y asientos</div>
+    </div>
+    <div class="item">
+      <div class="phone"><img src="../screenshots/game.png" alt="Partida"></div>
+      <div class="label">Anota la tirada</div>
+      <div class="desc">Totales en vivo</div>
+    </div>
+    <div class="item">
+      <div class="phone"><img src="../screenshots/results.png" alt="Resultados"></div>
+      <div class="label">Celebra el récord</div>
+      <div class="desc">Ganador y ranking</div>
+    </div>
+    <div class="item">
+      <div class="phone"><img src="../screenshots/top15.png" alt="Top 15"></div>
+      <div class="label">Sube al podio</div>
+      <div class="desc">Top 15 histórico</div>
+    </div>
+  </div>
+  <div class="footer">DADOS · PUNTUACIÓN AUTOMÁTICA · TOP 15 · PIKKRR</div>
+</body>
+</html>
